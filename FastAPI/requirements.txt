@@ -1,0 +1,8 @@
+Groq
+chromadb
+python-dotenv
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
